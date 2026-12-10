@@ -1,1 +1,2 @@
-
+# No external dependencies yet.
+# This will be populated once we add packages for host discovery / CLI parsing.
